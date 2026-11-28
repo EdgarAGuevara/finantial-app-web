@@ -1,3 +1,9 @@
+You can deploy now or later. To deploy now, open a terminal window, then navigate to or create a root directory for your web app.
+
+Sign in to Google
+`firebase login`
+
+TTTEEEEESST
 
 Initiate your project
 Run this command from your app's root directory:
